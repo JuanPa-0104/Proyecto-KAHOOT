@@ -18,7 +18,7 @@ public class Proyecto_Kahoot {
             System.out.println("2. Lectura crítica");
             System.out.println("3. Ciencias naturales");
             System.out.println("4. Ciencias sociales");
-            System.out.println("5. Inglés");
+            System.out.println("5. Analisis de Imagen ");
             System.out.println("0. Salir");
             System.out.print("Elige una opción: ");
 
@@ -204,8 +204,36 @@ public class Proyecto_Kahoot {
                     break;
                 }
                 case 5: {
-                    System.out.println("Proximamente Analisis de imagen... ");
-                    //Proximamente...
+                    System.out.println("Iniciando Analisis de imagen... ");
+                    String[] preguntas = {
+                        "Secuencia de figuras\n \u25B2 \u25B2\u25B2 \u25B2\u25B2\u25B2 " +
+                        "¿Cuál figura continúa la secuencia? ",
+                        // Pregunta 1
+                        "Rotacion espacial\n \u2191\n Si la flecha gira 90° en sentido horario, ¿hacia dónde apuntará? ",
+                        // Pregunta 2
+                        "Identificación de patrones\n \u25CB \u25CF \u25CB \u25CF \u25CB ?" + 
+                        "¿Cuál símbolo debe aparecer para mantener el patrón?",
+                        // Pregunta 3
+                        "Conteo de elementos\n " + 
+                        " ┌───────┐ " + 
+                        " │  ● ●  │ " + 
+                        " │ ● ● ● │ " + 
+                        " └───────┘ " + 
+                        " ¿Cuántos círculos hay en la figura representada? ",
+                        // Pregunta 4
+                        "Analogía visual\n \u25A1 \u2192 \u25A0 " + 
+                        "Un cuadrado vacío se convierte en un cuadrado relleno." + 
+                        "Si se aplica la misma transformación a un círculo vacío, ¿cuál sería el resultado? ",
+                        // Pregunta 5 
+                    };
+                    String[] respuestas = {
+                        "A. \u25B2 \u25B2\n B. \u25B2 \u25B2 \u25B2 \u25B2\n C. \u25BC \u25BC \u25BC \u25BC\n D. \u25B2 \u25BC \u25B2 ",
+                        "A. \u2190\n B. \u2193\n C. \u2192\n D. \u2191 ",
+                        "A. \u25CF\n B. \u25B2\n C. \u25A1\n D. \u25CB ",
+                        "A. 4\n B. 5\n C. 6\n D. 7 ",
+                        "A. Un triángulo relleno.\n B. Un círculo relleno.\n C. Un círculo vacío más grande.\n D. Un cuadrado vacío. ",
+                    };
+                    String[] correctas = {"B", "C", "A", "B", "B"};
                     break;
                 }
                 case 6: {
